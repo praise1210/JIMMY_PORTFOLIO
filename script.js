@@ -1,6 +1,6 @@
 
 // ==========================================
-// JIMMY JAREZ - PORTFOLIO JAVASCRIPT
+// PRAISE AKPELU - PORTFOLIO JAVASCRIPT
 // ==========================================
 
 
@@ -76,7 +76,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // ==========================================
 
     const revealElements = document.querySelectorAll(
-        ".section, .specialty-card, .hero-content, .hero-visual"
+        ".section, .specialty-card, .hero-content, .hero-visual, .project-card, .skill"
     );
 
     if (
@@ -420,10 +420,10 @@ document.addEventListener("DOMContentLoaded", () => {
     if (typingElement) {
 
         const titles = [
-            "a Frontend Engineer",
-            "a Full-Stack Developer",
-            "a Software Developer",
-            "an AI Enthusiast"
+            "a Frontend Developer",
+            "a Software Engineer",
+            "an AI Enthusiast",
+            "a Graphic Designer"
         ];
 
         let titleIndex = 0;
@@ -541,12 +541,12 @@ document.addEventListener("DOMContentLoaded", () => {
     // ==========================================
 
     console.log(
-        "%c Welcome to Jimmy Jarez's Portfolio! ",
+        "%c Welcome to Praise Akpelu's Portfolio! ",
         "background: #d6a84f; color: #080808; font-size: 16px; font-weight: bold; padding: 10px;"
     );
 
     console.log(
-        "Full-Stack Developer | Frontend Engineer | AI Enthusiast"
+        "Frontend Developer | Software Engineer | AI Enthusiast"
     );
 
 
